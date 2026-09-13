@@ -73,7 +73,7 @@ resolver automáticamente.
 
 La solución no fue seguir ajustando el entorno local, sino reconocer que el
 problema *era* el entorno local, y moverlo a un lugar donde esa variable no
-existiera: un pipeline de **GitHub Actions** ([[CI-CD con GitHub Actions]])
+existiera: un pipeline de **GitHub Actions** ([[CI‐CD con GitHub Actions]])
 corriendo sobre un runner Ubuntu limpio. Ahí, sin ningún ajuste adicional,
 las 5 pruebas de Testcontainers pasaron a la primera.
 
