@@ -34,7 +34,8 @@ Este reporte se genera automáticamente en **GitHub Actions** en cada push a
 | `registry` (raíz) | 37% | n/a |
 | **Total** | **91%** (51 de 578 instrucciones sin cubrir) | **70%** (7 de 24 ramas sin cubrir) |
 
-*(Captura del reporte JaCoCo: pega aquí la imagen arrastrándola a este editor — GitHub la sube y genera el link automáticamente)*
+<img width="1919" height="429" alt="image" src="https://github.com/user-attachments/assets/080151cd-0094-4851-9008-b66557757bb4" />
+
 
 ## Qué clases no se pudieron cubrir al 100% y por qué
 
