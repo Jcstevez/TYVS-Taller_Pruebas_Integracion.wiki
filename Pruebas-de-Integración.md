@@ -52,3 +52,8 @@ taller también incluye pruebas con Testcontainers contra PostgreSQL real
 [INFO] Running edu.unisabana.tyvs.registry.application.usecase.RegistryIT
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.911 s
 ```
+
+## Código relacionado
+- [Registry.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/main/java/edu/unisabana/tyvs/registry/application/usecase/Registry.java)
+- [RegistryRepository.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/main/java/edu/unisabana/tyvs/registry/infrastructure/persistence/RegistryRepository.java)
+- [RegistryIT.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/application/usecase/RegistryIT.java)
