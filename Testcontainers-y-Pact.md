@@ -109,3 +109,9 @@ solo se lee su contrato.
 
 [INFO] Running edu.unisabana.tyvs.registry.delivery.rest.RegistraduriaProviderPactIT
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+
+## Código relacionado
+- [RegistryRepositoryPostgresIT.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/infrastructure/persistence/RegistryRepositoryPostgresIT.java)
+- [CertificadoService.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/main/java/edu/unisabana/tyvs/certificados/CertificadoService.java)
+- [CertificadoServicePactTest.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/certificados/CertificadoServicePactTest.java)
+- [RegistraduriaProviderPactIT.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/delivery/rest/RegistraduriaProviderPactIT.java)
