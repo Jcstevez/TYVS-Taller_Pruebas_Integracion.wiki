@@ -18,7 +18,7 @@ incorrectamente en 0%.
 ## Dónde corre
 Este reporte se genera automáticamente en **GitHub Actions** en cada push a
 `master`, usando un runner Ubuntu limpio con Docker nativo — ver
-[[CI-CD con GitHub Actions]] para el porqué de esa decisión.
+[[CI‐CD con GitHub Actions]] para el porqué de esa decisión.
 
 ## Resultado final
 
