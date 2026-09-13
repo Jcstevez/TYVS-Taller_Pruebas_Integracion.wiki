@@ -13,7 +13,7 @@ aplicación con arquitectura limpia (`domain`, `application`, `infrastructure`, 
 
 ## Equipo
 - Juan Camilo Estevez — Pruebas de Integración (H2), Pruebas con Mocks, Matriz de pruebas, Gestión de defectos
-- Sofy Alejandra Prada Murillo — Testcontainers, Contract Testing (Pact), Pruebas de Sistema (HTTP), Cobertura JaCoCo, Reflexión final
+- Sofy Alejandra Prada Murillo — Testcontainers, Contract Testing (Pact), Pruebas de Sistema (HTTP), Cobertura JaCoCo, CI/CD
 
 ## Páginas de este Wiki
 - [[Tipos de Pruebas]]
@@ -22,5 +22,9 @@ aplicación con arquitectura limpia (`domain`, `application`, `infrastructure`, 
 - [[Pruebas con Mockito]]
 - [[Pruebas de Sistema]] *(Sofy)*
 - [[Testcontainers y Pact]] *(Sofy)*
-- [[Resultados y Cobertura]] *(Sofy)*
-- [[Conclusiones]]
+- [[CI-CD con GitHub Actions]] *(Sofy)*
+
+## Otros entregables
+- `matriz_pruebas.md` — matriz combinada de los 27 casos de prueba de ambos integrantes
+- `defectos.md` — defectos analizados durante el desarrollo
+- `reflexion_final.md` — reflexión y conclusiones del taller
