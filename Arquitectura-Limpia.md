@@ -54,3 +54,8 @@ una implementación concreta, se puede:
 El mismo caso de uso, tres formas de probarlo, sin cambiar una línea de
 `Registry.java`. Ese es el beneficio central de la arquitectura limpia para
 testing.
+
+## Código relacionado
+- [RegistryApplication.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/main/java/edu/unisabana/tyvs/registry/RegistryApplication.java)
+- [RegistryConfig.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/main/java/edu/unisabana/tyvs/registry/config/RegistryConfig.java)
+- [Person.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/main/java/edu/unisabana/tyvs/registry/domain/model/Person.java)
