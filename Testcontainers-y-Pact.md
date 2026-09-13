@@ -34,29 +34,36 @@ class RegistryRepositoryPostgresIT {
 Si Docker no está disponible, la clase entera se **salta** (no falla) — un
 compañero de equipo sin Docker no debería ver el build en rojo por eso.
 
-### ⚠️ Limitación de entorno encontrada
-Durante el desarrollo de este taller enfrentamos un problema real y
-persistente de compatibilidad entre **Docker Desktop 4.x en Windows/WSL2** y
-la librería `docker-java` que usa Testcontainers 1.19.8/1.20.4:
+### Actualización — resuelto vía CI/CD
+Durante el desarrollo enfrentamos un problema real y persistente de
+compatibilidad entre **Docker Desktop 4.90/Docker Engine 29.x en
+Windows/WSL2** y la librería `docker-java` que usa Testcontainers: la
+llamada inicial de verificación (`GET /v1.32/info`) usa una versión de API
+demasiado vieja para lo que exige el motor de Docker moderno (mínimo 1.40).
 
-- El proxy interno de Docker Desktop (`docker-desktop.address`) intercepta
-  las llamadas a la API de Docker y responde con un objeto JSON vacío en vez
-  de reenviar la petición real, sin importar si se accede por named pipe
-  (Windows) o por socket Unix (WSL).
-- Instalar un motor Docker nativo dentro de WSL (`get-docker.sh`) resolvió el
-  problema de proxy, pero expuso un segundo problema: la versión de API que
-  `docker-java` solicita por defecto (`/v1.32/info`) es más vieja que la
-  mínima que acepta Docker 29.x (`1.40+`), y la variable de entorno
-  `DOCKER_API_VERSION` no tuvo efecto en esta combinación de versiones.
-- Como resultado, `RegistryRepositoryPostgresIT` se **saltó** (`Skipped`) en
-  nuestro entorno de desarrollo en vez de ejecutarse, por diseño de la propia
-  prueba (`@EnabledIf("hayDocker")`).
+Agotamos las alternativas locales: named pipes distintos (`docker_cli`,
+`docker_engine`, `dockerDesktopLinuxEngine`), exposición por TCP, un motor
+Docker nativo instalado dentro de WSL (evitando el proxy de Docker Desktop),
+dos versiones de Testcontainers (1.20.4 y 1.21.3), y la variable
+`DOCKER_API_VERSION` en tres formas distintas (export de sesión, `setx`
+permanente, y como parámetro `-D` de Maven) — todo probado en dos máquinas
+Windows distintas con el mismo resultado exacto.
 
-**Aprendizaje:** el diseño de "saltar si Docker no está disponible" en vez de
-fallar demostró su valor exactamente para este escenario — el resto del
-build (`mvn verify`) siguió corriendo y reportando `BUILD SUCCESS` en las
-demás pruebas, en vez de bloquear todo el pipeline por un problema de
-infraestructura local ajeno a la lógica de negocio.
+La solución fue dejar de pelear con el entorno local y mover la ejecución de
+pruebas a **GitHub Actions** (ver [[CI-CD con GitHub Actions]]), donde un
+runner Ubuntu limpio con Docker nativo no tiene ninguno de estos problemas.
+Ahí, `RegistryRepositoryPostgresIT` corre sus 5 pruebas contra PostgreSQL
+real sin ningún ajuste adicional:
+
+**Aprendizaje real del taller:** el diseño defensivo de la prueba
+(`@EnabledIf("hayDocker")`, saltar en vez de fallar) sí cumplió su propósito
+mientras se investigaba el problema — permitió seguir entregando valor
+(`BUILD SUCCESS` en el resto del proyecto) mientras el entorno local estaba
+roto. Pero la solución de fondo no fue "arreglar Windows", sino **eliminar la
+dependencia del entorno local por completo** llevando la ejecución a un
+entorno reproducible (CI). Esa es, en la práctica, la razón por la que los
+equipos reales corren Testcontainers en pipelines y no solo en la máquina de
+cada desarrollador.
 
 ---
 
@@ -97,10 +104,8 @@ solo se lee su contrato.
 
 ### Evidencia de ejecución
 
-```
 [INFO] Running edu.unisabana.tyvs.certificados.CertificadoServicePactTest
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
 
 [INFO] Running edu.unisabana.tyvs.registry.delivery.rest.RegistraduriaProviderPactIT
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
-```
