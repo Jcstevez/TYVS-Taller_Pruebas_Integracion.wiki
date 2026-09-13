@@ -76,3 +76,8 @@ contra una BD real.
 [INFO] Running edu.unisabana.tyvs.registry.application.usecase.RegistryWithMockTest
 [INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.425 s
 ```
+
+## Código relacionado
+- [Registry.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/main/java/edu/unisabana/tyvs/registry/application/usecase/Registry.java)
+- [RegistryRepositoryPort.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/main/java/edu/unisabana/tyvs/registry/application/port/out/RegistryRepositoryPort.java)
+- [RegistryWithMockTest.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/application/usecase/RegistryWithMockTest.java)
