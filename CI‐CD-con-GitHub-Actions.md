@@ -70,6 +70,7 @@ de inmediato.
 Con el workflow corriendo en CI, las 5 pruebas de
 `RegistryRepositoryPostgresIT` (Testcontainers/PostgreSQL) pasan sin
 omisiones por primera vez en todo el desarrollo del taller:
+
 [INFO] Running edu.unisabana.tyvs.registry.infrastructure.persistence.RegistryRepositoryPostgresIT
 [INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.130 s
 
