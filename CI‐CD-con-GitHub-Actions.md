@@ -94,3 +94,7 @@ entorno de desarrollo local (con sus años de configuraciones acumuladas,
 versiones de herramientas, y particularidades de cada máquina) no siempre
 garantiza. Un entorno de CI, reconstruido desde cero en cada corrida,
 elimina esa variable por completo.
+
+## Código relacionado
+- [tests.yml](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/.github/workflows/tests.yml)
+- [pom.xml](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/pom.xml)
