@@ -50,3 +50,8 @@ es un dato mal formado que envió el cliente.
 [INFO] Running edu.unisabana.tyvs.registry.delivery.rest.RegistryControllerIT
 [INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 19.29 s
 ```
+
+## Código relacionado
+- [RegistryController.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/main/java/edu/unisabana/tyvs/registry/delivery/rest/RegistryController.java)
+- [RegistryExceptionHandler.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/main/java/edu/unisabana/tyvs/registry/delivery/rest/RegistryExceptionHandler.java)
+- [RegistryControllerIT.java](https://github.com/Jcstevez/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/delivery/rest/RegistryControllerIT.java)
