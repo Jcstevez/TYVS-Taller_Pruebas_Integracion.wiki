@@ -22,7 +22,7 @@ aplicación con arquitectura limpia (`domain`, `application`, `infrastructure`, 
 - [[Pruebas con Mockito]]
 - [[Pruebas de Sistema]] *(Sofy)*
 - [[Testcontainers y Pact]] *(Sofy)*
-- [[CI-CD con GitHub Actions]] *(Sofy)*
+- [[CI‐CD con GitHub Actions]] *(Sofy)*
 
 ## Otros entregables
 - `matriz_pruebas.md` — matriz combinada de los 27 casos de prueba de ambos integrantes
